@@ -1,0 +1,10 @@
+data/
+models/
+MEETING_PREP.md
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.ipynb_checkpoints/
+*.egg-info/
+.kaggle/

@@ -1,0 +1,10 @@
+torch
+torchvision
+monai
+scikit-learn
+matplotlib
+pandas
+numpy
+streamlit
+kaggle
+jupyter
