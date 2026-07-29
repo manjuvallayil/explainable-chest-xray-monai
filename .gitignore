@@ -1,5 +1,6 @@
 data/
-models/
+models/*
+!models/densenet121_chest_xray.pt
 MEETING_PREP.md
 __pycache__/
 *.pyc
